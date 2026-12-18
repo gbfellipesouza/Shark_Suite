@@ -161,4 +161,4 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\ops\painel-shark-api.ps1
 ## Authors and License
 
 Developed by **Ryan Moore** and **Gabriel Fellipe**.  
-Licensed under the [MIT](SharkSuite\LICENSE) License.
+Licensed under the [MIT](LICENSE) License.
