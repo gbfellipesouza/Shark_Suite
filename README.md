@@ -1,4 +1,3 @@
-[README.en.md](README.en.md)
 # SharkApp — IT Diagnostics, Hardware Inventory & Report Management Suite
 
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
@@ -7,7 +6,6 @@
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?logo=windows&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-**Language:** [Português (BR)](README.md) | English
 
 **SharkApp** is a desktop and client-server enterprise suite built for field IT teams to perform **automated workstation maintenance**, **comprehensive hardware diagnostics and inventory collection**, **resilient submission to a central REST API** (with an offline queue and temporary network routing), and **remote report management**.
 
