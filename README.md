@@ -18,13 +18,13 @@
 ## Interface
 
 ### Main Menu (`SharkApp`)
-![SharkApp Main Menu](docs/images/01-main-menu.png)
+![SharkApp Main Menu](01-main-menu.png)
 
 ### Report Manager
-![Report Manager](docs/images/02-report-manager.png)
+![Report Manager](02-report-manager.png)
 
 ### Server Control Panel (`SHARK-API`)
-![API Server Control Panel](docs/images/03-server-panel.png)
+![API Server Control Panel](03-server-panel.png)
 
 ---
 
