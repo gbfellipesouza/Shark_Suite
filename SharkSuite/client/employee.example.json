@@ -1,0 +1,7 @@
+{
+  "device_id": "hd-tecnico-01",
+  "employee_name": "Tecnico01",
+  "api_base_url": "http://127.0.0.1:3000",
+  "temp_ip_start": 230,
+  "temp_ip_end": 250
+}

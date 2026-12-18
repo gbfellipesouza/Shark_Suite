@@ -1,0 +1,19 @@
+{
+  "name": "shark-inventory-api",
+  "version": "1.0.0",
+  "description": "API REST para coleta, validacao, provisionamento de dispositivos e gerenciamento de relatorios de inventario do SharkApp.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "migrate": "node scripts/run-migrations.js",
+    "archive": "node scripts/archive-daily-reports.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "helmet": "^8.3.0",
+    "pg": "^8.23.1"
+  }
+}
