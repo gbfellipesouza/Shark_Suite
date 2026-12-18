@@ -1,4 +1,4 @@
-[README.en.md](https://github.com/user-attachments/files/36548438/README.en.md)
+[README.en.md](README.en.md)
 # SharkApp — IT Diagnostics, Hardware Inventory & Report Management Suite
 
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
